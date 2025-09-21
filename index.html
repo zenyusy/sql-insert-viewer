@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>SQL Insert Viewer</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>SQL Insert Viewer</h1>
+
+        <div class="controls">
+            <button id="toggleBtn">Switch to View Mode</button>
+            <span id="msg" class="msg"></span>
+        </div>
+
+        <div id="inputArea">
+            <textarea id="sqlInput" placeholder="INSERT INTO ..."></textarea>
+        </div>
+
+        <div id="viewArea" class="hidden" aria-hidden="true">
+            <div id="rendered"></div>
+            <div class="hint">Click a column name to highlight values in that column. Click again to clear.</div>
+        </div>
+    </div>
+
+    <script src="nodesqlparser.umd.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
